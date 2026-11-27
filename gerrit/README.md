@@ -9,7 +9,7 @@ git branch backup-$(date +%Y%m%d)
 git stash -u
 
 2. Làm sạch (đang đứng ở <branch> sẵn)
-git checkout <branch>
+git checkout <remote>/branch>
 git fetch <remote> <branch>
 git reset --hard <remote>/<branch>
 git clean -fd
