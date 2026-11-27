@@ -3,7 +3,7 @@ p
 
 
 # Resolve conflict
-
+~~~
 1. Backup
 git branch backup-$(date +%Y%m%d)
 git stash -u
@@ -21,3 +21,4 @@ git cherry-pick FETCH_HEAD
 4. Sửa conflict nếu có, rồi push
 git add <file> → git cherry-pick --continue
 git push <remote> HEAD:refs/for/<branch>
+~~~
